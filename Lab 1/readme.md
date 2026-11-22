@@ -1,6 +1,7 @@
 # Basic Router Configuration & Layer 3 Diagnostics
-
 A hands-on networking lab built in **Cisco Packet Tracer** demonstrating router initialization, CLI access hardening, IPv4 subnet addressing, and Layer 3 connectivity troubleshooting across a multi-router topology.
+
+
 ![Lab 1.5.2 Basic Router Configuration Lab](lab1.png)
 ---
 
